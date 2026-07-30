@@ -50,12 +50,3 @@ Include the following information with a report:
 MIT. InfoPanel and The Elder Scrolls Online remain the property of their
 respective authors and owners. This project is not affiliated with or endorsed
 by the InfoPanel authors or ZeniMax Online Studios.
-
----
-
-## 中文说明
-
-这是 InfoPanel 1.63 的独立布局补丁，不包含、复制或覆盖 InfoPanel 源码。
-它修复信息换行、内容截断、关闭帧率时左侧空白，以及切换帧率/延迟设置后布局错位的问题。
-
-安装到 `live/AddOns/InfoPanelLayoutFix`，启用后执行一次 `/reloadui`。
