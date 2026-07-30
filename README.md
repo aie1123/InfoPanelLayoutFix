@@ -6,6 +6,7 @@ An independent compatibility patch for the Elder Scrolls Online add-on
 - information wrapping onto a second line;
 - clipped values caused by estimated text widths;
 - the empty space left by a hidden framerate meter;
+- the residual left-edge gap from the native performance-meter safe area;
 - layout resets when the framerate or latency setting changes.
 
 The patch does not include or modify InfoPanel source code.
@@ -40,6 +41,7 @@ Include the following information with a report:
 
 - InfoPanel and InfoPanel Layout Fix versions;
 - whether framerate and latency are enabled;
+- the full output from `/iplfdebug`;
 - the full BugCatcher stack trace;
 - a screenshot showing the whole information panel.
 
